@@ -1,8 +1,6 @@
 # 👋 Hi, I'm Yasser Daoud
-**M.Sc. Data Analytics & AI Student | Machine Learning Enthusiast**  
-📍 Agadir, Morocco | 🎯 Passionate about Applied AI & Computer Vision  
- **Portfolio :** https://dashing-salamander-6f9281.netlify.app/
-
+**I am a PhD student in Artificial Intelligence, with a research focus on Vision-Language Models (VLMs) and reliable multimodal reasoning.**  
+📍 Agadir, Morocco | 🎯 My research explores how to improve the reliability of vision-language systems, particularly under distribution shifts and semantic ambiguity. I am interested in uncertainty estimation, hallucination detection, model calibration, and developing more trustworthy multimodal AI systems.  
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://linkedin.com/in/yasser-daoud-799893288)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?logo=gmail&logoColor=white)](mailto:yasser.daoud@edu.uiz.ac.ma)
